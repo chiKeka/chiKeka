@@ -1,12 +1,16 @@
 ### Bruno Chikeka
 
-**Evidence-grounded AI for major public infrastructure programmes** — how governments and institutions measure, encode, and govern complex delivery.
+**Major programme and infrastructure delivery practitioner · Independent research**
 
-I work at the intersection of **AI**, **infrastructure / major programmes**, and **public policy / institutions**.
+I explore how complex programmes can be represented, understood and governed through evidence-grounded tools, AI and institutional design.
 
-- Completing Oxford MMPM — PSPE dissertation (Programme Structural Prediction Engine)
-- Building Programme Encoder & Programme World Model
-- Founder, [Acentrium](https://acentrium.com) · [Acentrium Africa](https://acentrium.org)
-- Writing: Future Stakeholder · policy venues
+- Completing MSc in Major Programme Management at Saïd Business School, University of Oxford.
+- Voluntary Director, Acentrium Ltd/Gte (nonprofit work advancing AI capability).
 
-Hub: [chikeka.github.io](https://chikeka.github.io) · HF: [@Chikeka](https://huggingface.co/Chikeka)
+**Research, made tangible:** [brunochikeka.com](https://brunochikeka.com/)
+
+- [Program Structural Intelligence / Programme Atlas](https://psi-programme-atlas.vercel.app/) — public civil-infrastructure research demonstrator.
+- [Major Programme Decision Laboratory](https://brunochikeka.com/laboratory) — interactive educational decision tools and evidence-based validation.
+- [Public Ledger](https://ledger.brunochikeka.com/) — dated public forecast records and scoring.
+
+[Research method](https://brunochikeka.com/research/psi) · [GitHub](https://github.com/chiKeka) · [Hugging Face](https://huggingface.co/Chikeka) · [Substack](https://chikeka.substack.com/)
