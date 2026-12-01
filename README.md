@@ -9,7 +9,7 @@ I explore how complex programmes can be represented, understood and governed thr
 
 **Research, made tangible:** [brunochikeka.com](https://brunochikeka.com/)
 
-- [Program Structural Intelligence / Programme Atlas](https://psi-programme-atlas.vercel.app/) — public civil-infrastructure research demonstrator.
+- [Program Structural Intelligence / Programme Atlas](https://atlas.brunochikeka.com/) — public civil-infrastructure research demonstrator.
 - [Major Programme Decision Laboratory](https://brunochikeka.com/laboratory) — interactive educational decision tools and evidence-based validation.
 - [Public Ledger](https://ledger.brunochikeka.com/) — dated public forecast records and scoring.
 
